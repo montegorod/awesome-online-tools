@@ -1291,6 +1291,14 @@
     "featured": false
   },
   {
+    "name": "RIC Forex Trading Calculators",
+    "url": "https://ricforex.com/en/calculators.html",
+    "description": "Free browser calculators for Forex, gold, index and Bitcoin traders: position size, gain needed to recover a drawdown, and profit-share fee, no sign-up.",
+    "category": "Finance Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Developer Tools",
     "description": "Format, validate, repair and compare JSON locally in your browser without an account or uploading your input.",
     "featured": false,
